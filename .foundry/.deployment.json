@@ -1,0 +1,12 @@
+{
+  "projectId": "91f6aadc-80cb-4d19-b3de-d081e443d651",
+  "hostedAgentDeployOptions": {
+    "deploymentMethod": "zip",
+    "zipPackageMode": "remote",
+    "zipRuntime": "python_3_13",
+    "zipEntryPoint": [
+      "python",
+      "-m langchain_azure_ai.agents.hosting.run --protocol responses"
+    ]
+  }
+}

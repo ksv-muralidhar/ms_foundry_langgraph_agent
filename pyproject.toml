@@ -1,0 +1,23 @@
+[project]
+name = "investing_com_langgraph_agent"
+version = "0.1.0"
+description = "NL2SQL LangGraph agent to answer queries related to investing.com data"
+requires-python = ">=3.12"
+dependencies = [
+    "langchain-azure-ai[hosting]>=1.2.9",
+    "azure-ai-contentunderstanding>=1.2.0b2",
+    "azure-ai-projects",
+    "openai<3",
+    "httpx<1",
+    "langchain",
+    "langchain-openai",
+    "langchain-mcp-adapters",
+    "mcp>=1.24,<2",
+    "python-dotenv",
+    "debugpy",
+    "pandas",
+    "matplotlib",
+    "async-lru",
+    "langgraph",
+    "pydantic"
+]
